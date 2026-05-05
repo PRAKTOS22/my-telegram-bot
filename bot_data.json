@@ -1,0 +1,48 @@
+{
+  "users": {
+    "7680847434": {
+      "name": "!RWFGDG",
+      "clicks": 1,
+      "ref_count": 0,
+      "ref_by": null,
+      "balance": 0,
+      "xp": 5,
+      "level": 1,
+      "daily_bonus_date": null,
+      "roulette_wins": 0,
+      "achievements": [
+        "novice"
+      ],
+      "shop_boost": null,
+      "ref_code": "ref_7680847434_3503"
+    }
+  },
+  "feedback": [],
+  "daily_quests": {
+    "7680847434": {
+      "quests": [
+        {
+          "desc": "Перейти в TRIX",
+          "type": "click_casino",
+          "target": 1,
+          "casino": "trix",
+          "progress": 0
+        },
+        {
+          "desc": "Сыграть в рулетку",
+          "type": "roulette",
+          "target": 1,
+          "progress": 0
+        }
+      ],
+      "date": "2026-05-05",
+      "completed": false
+    }
+  },
+  "settings": {
+    "total_clicks": 1,
+    "jackpot": 1000,
+    "jackpot_tickets": {},
+    "last_jackpot_reset": "2026-05-05"
+  }
+}
